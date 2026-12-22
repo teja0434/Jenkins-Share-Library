@@ -1,3 +1,5 @@
 def call() {
-    echo "Building application..."
+    echo "Building Application..."
+
+    sh 'mvn clean install'
 }

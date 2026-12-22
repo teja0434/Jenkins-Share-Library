@@ -1,5 +1,5 @@
 def call() {
-    echo "Building Application..."
+    echo "Building Application... on "
 
     sh 'date'
 }
